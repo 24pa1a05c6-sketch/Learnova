@@ -1,0 +1,13 @@
+# Backend Git Ignore Policy
+.env
+.env.*
+!.env.example
+node_modules/
+uploads/
+data/
+screenshots/
+logs/
+*.log
+*.mp3
+*.wav
+.DS_Store
